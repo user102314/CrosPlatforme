@@ -1,0 +1,226 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\l\\Downloads\\NumberGuesserPlus\\NumberGuesserPlus\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{16D91DF6-D728-4783-A59A-FED13284E6E8}|NumberGuesserPlus\\NumberGuesserPlus.csproj|c:\\users\\l\\downloads\\numberguesserplus\\numberguesserplus\\numberguesserplus\\viewmodels\\gamevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16D91DF6-D728-4783-A59A-FED13284E6E8}|NumberGuesserPlus\\NumberGuesserPlus.csproj|solutionrelative:numberguesserplus\\viewmodels\\gamevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA647B93-1A2D-4F9C-ADFE-BF27563C0C6C}|TestGuesserPlus\\TestGuesserPlus.csproj|c:\\users\\l\\downloads\\numberguesserplus\\numberguesserplus\\testguesserplus\\unittestgameusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA647B93-1A2D-4F9C-ADFE-BF27563C0C6C}|TestGuesserPlus\\TestGuesserPlus.csproj|solutionrelative:testguesserplus\\unittestgameusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA647B93-1A2D-4F9C-ADFE-BF27563C0C6C}|TestGuesserPlus\\TestGuesserPlus.csproj|c:\\users\\l\\downloads\\numberguesserplus\\numberguesserplus\\testguesserplus\\integrationtestrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA647B93-1A2D-4F9C-ADFE-BF27563C0C6C}|TestGuesserPlus\\TestGuesserPlus.csproj|solutionrelative:testguesserplus\\integrationtestrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA647B93-1A2D-4F9C-ADFE-BF27563C0C6C}|TestGuesserPlus\\TestGuesserPlus.csproj|c:\\users\\l\\downloads\\numberguesserplus\\numberguesserplus\\testguesserplus\\testhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA647B93-1A2D-4F9C-ADFE-BF27563C0C6C}|TestGuesserPlus\\TestGuesserPlus.csproj|solutionrelative:testguesserplus\\testhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27C516E-596C-4B83-875D-7257A6286354}|NumberGuesserPlus.Core\\NumberGuesserPlus.Core.csproj|c:\\users\\l\\downloads\\numberguesserplus\\numberguesserplus\\numberguesserplus.core\\business\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27C516E-596C-4B83-875D-7257A6286354}|NumberGuesserPlus.Core\\NumberGuesserPlus.Core.csproj|solutionrelative:numberguesserplus.core\\business\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA647B93-1A2D-4F9C-ADFE-BF27563C0C6C}|TestGuesserPlus\\TestGuesserPlus.csproj|c:\\users\\l\\downloads\\numberguesserplus\\numberguesserplus\\testguesserplus\\unittestgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA647B93-1A2D-4F9C-ADFE-BF27563C0C6C}|TestGuesserPlus\\TestGuesserPlus.csproj|solutionrelative:testguesserplus\\unittestgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27C516E-596C-4B83-875D-7257A6286354}|NumberGuesserPlus.Core\\NumberGuesserPlus.Core.csproj|c:\\users\\l\\downloads\\numberguesserplus\\numberguesserplus\\numberguesserplus.core\\business\\gameusecases.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27C516E-596C-4B83-875D-7257A6286354}|NumberGuesserPlus.Core\\NumberGuesserPlus.Core.csproj|solutionrelative:numberguesserplus.core\\business\\gameusecases.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27C516E-596C-4B83-875D-7257A6286354}|NumberGuesserPlus.Core\\NumberGuesserPlus.Core.csproj|c:\\users\\l\\downloads\\numberguesserplus\\numberguesserplus\\numberguesserplus.core\\services\\igamerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27C516E-596C-4B83-875D-7257A6286354}|NumberGuesserPlus.Core\\NumberGuesserPlus.Core.csproj|solutionrelative:numberguesserplus.core\\services\\igamerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27C516E-596C-4B83-875D-7257A6286354}|NumberGuesserPlus.Core\\NumberGuesserPlus.Core.csproj|c:\\users\\l\\downloads\\numberguesserplus\\numberguesserplus\\numberguesserplus.core\\entities\\gamestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27C516E-596C-4B83-875D-7257A6286354}|NumberGuesserPlus.Core\\NumberGuesserPlus.Core.csproj|solutionrelative:numberguesserplus.core\\entities\\gamestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27C516E-596C-4B83-875D-7257A6286354}|NumberGuesserPlus.Core\\NumberGuesserPlus.Core.csproj|c:\\users\\l\\downloads\\numberguesserplus\\numberguesserplus\\numberguesserplus.core\\entities\\gameinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27C516E-596C-4B83-875D-7257A6286354}|NumberGuesserPlus.Core\\NumberGuesserPlus.Core.csproj|solutionrelative:numberguesserplus.core\\entities\\gameinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27C516E-596C-4B83-875D-7257A6286354}|NumberGuesserPlus.Core\\NumberGuesserPlus.Core.csproj|c:\\users\\l\\downloads\\numberguesserplus\\numberguesserplus\\numberguesserplus.core\\entities\\repoconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27C516E-596C-4B83-875D-7257A6286354}|NumberGuesserPlus.Core\\NumberGuesserPlus.Core.csproj|solutionrelative:numberguesserplus.core\\entities\\repoconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{461E54F3-5198-41EC-9F62-FDB214535912}|NumberGuesserPlus.Infrastructure\\NumberGuesserPlus.Infrastructure.csproj|c:\\users\\l\\downloads\\numberguesserplus\\numberguesserplus\\numberguesserplus.infrastructure\\repo\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{461E54F3-5198-41EC-9F62-FDB214535912}|NumberGuesserPlus.Infrastructure\\NumberGuesserPlus.Infrastructure.csproj|solutionrelative:numberguesserplus.infrastructure\\repo\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GameVM.cs",
+              "DocumentMoniker": "C:\\Users\\l\\Downloads\\NumberGuesserPlus\\NumberGuesserPlus\\NumberGuesserPlus\\ViewModels\\GameVM.cs",
+              "RelativeDocumentMoniker": "NumberGuesserPlus\\ViewModels\\GameVM.cs",
+              "ToolTip": "C:\\Users\\l\\Downloads\\NumberGuesserPlus\\NumberGuesserPlus\\NumberGuesserPlus\\ViewModels\\GameVM.cs*",
+              "RelativeToolTip": "NumberGuesserPlus\\ViewModels\\GameVM.cs*",
+              "ViewState": "AgIAAIsAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T09:10:51.385Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IntegrationTestRepository.cs",
+              "DocumentMoniker": "C:\\Users\\l\\Downloads\\NumberGuesserPlus\\NumberGuesserPlus\\TestGuesserPlus\\IntegrationTestRepository.cs",
+              "RelativeDocumentMoniker": "TestGuesserPlus\\IntegrationTestRepository.cs",
+              "ToolTip": "C:\\Users\\l\\Downloads\\NumberGuesserPlus\\NumberGuesserPlus\\TestGuesserPlus\\IntegrationTestRepository.cs",
+              "RelativeToolTip": "TestGuesserPlus\\IntegrationTestRepository.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAmwHwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T16:10:48.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UnitTestGameUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\l\\Downloads\\NumberGuesserPlus\\NumberGuesserPlus\\TestGuesserPlus\\UnitTestGameUseCase.cs",
+              "RelativeDocumentMoniker": "TestGuesserPlus\\UnitTestGameUseCase.cs",
+              "ToolTip": "C:\\Users\\l\\Downloads\\NumberGuesserPlus\\NumberGuesserPlus\\TestGuesserPlus\\UnitTestGameUseCase.cs",
+              "RelativeToolTip": "TestGuesserPlus\\UnitTestGameUseCase.cs",
+              "ViewState": "AgIAAJ4AAAAAAAAAAAAqwK4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T15:29:45.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UnitTestGame.cs",
+              "DocumentMoniker": "C:\\Users\\l\\Downloads\\NumberGuesserPlus\\NumberGuesserPlus\\TestGuesserPlus\\UnitTestGame.cs",
+              "RelativeDocumentMoniker": "TestGuesserPlus\\UnitTestGame.cs",
+              "ToolTip": "C:\\Users\\l\\Downloads\\NumberGuesserPlus\\NumberGuesserPlus\\TestGuesserPlus\\UnitTestGame.cs",
+              "RelativeToolTip": "TestGuesserPlus\\UnitTestGame.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAwwGQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T14:41:31.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TestHelper.cs",
+              "DocumentMoniker": "C:\\Users\\l\\Downloads\\NumberGuesserPlus\\NumberGuesserPlus\\TestGuesserPlus\\TestHelper.cs",
+              "RelativeDocumentMoniker": "TestGuesserPlus\\TestHelper.cs",
+              "ToolTip": "C:\\Users\\l\\Downloads\\NumberGuesserPlus\\NumberGuesserPlus\\TestGuesserPlus\\TestHelper.cs",
+              "RelativeToolTip": "TestGuesserPlus\\TestHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T14:41:19.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GameUseCases.cs",
+              "DocumentMoniker": "C:\\Users\\l\\Downloads\\NumberGuesserPlus\\NumberGuesserPlus\\NumberGuesserPlus.Core\\Business\\GameUseCases.cs",
+              "RelativeDocumentMoniker": "NumberGuesserPlus.Core\\Business\\GameUseCases.cs",
+              "ToolTip": "C:\\Users\\l\\Downloads\\NumberGuesserPlus\\NumberGuesserPlus\\NumberGuesserPlus.Core\\Business\\GameUseCases.cs",
+              "RelativeToolTip": "NumberGuesserPlus.Core\\Business\\GameUseCases.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAmwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T14:33:14.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IGameRepository.cs",
+              "DocumentMoniker": "C:\\Users\\l\\Downloads\\NumberGuesserPlus\\NumberGuesserPlus\\NumberGuesserPlus.Core\\Services\\IGameRepository.cs",
+              "RelativeDocumentMoniker": "NumberGuesserPlus.Core\\Services\\IGameRepository.cs",
+              "ToolTip": "C:\\Users\\l\\Downloads\\NumberGuesserPlus\\NumberGuesserPlus\\NumberGuesserPlus.Core\\Services\\IGameRepository.cs",
+              "RelativeToolTip": "NumberGuesserPlus.Core\\Services\\IGameRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T14:33:07.901Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GameManager.cs",
+              "DocumentMoniker": "C:\\Users\\l\\Downloads\\NumberGuesserPlus\\NumberGuesserPlus\\NumberGuesserPlus.Core\\Business\\GameManager.cs",
+              "RelativeDocumentMoniker": "NumberGuesserPlus.Core\\Business\\GameManager.cs",
+              "ToolTip": "C:\\Users\\l\\Downloads\\NumberGuesserPlus\\NumberGuesserPlus\\NumberGuesserPlus.Core\\Business\\GameManager.cs",
+              "RelativeToolTip": "NumberGuesserPlus.Core\\Business\\GameManager.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAADAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T14:29:21.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RepoConfig.cs",
+              "DocumentMoniker": "C:\\Users\\l\\Downloads\\NumberGuesserPlus\\NumberGuesserPlus\\NumberGuesserPlus.Core\\Entities\\RepoConfig.cs",
+              "RelativeDocumentMoniker": "NumberGuesserPlus.Core\\Entities\\RepoConfig.cs",
+              "ToolTip": "C:\\Users\\l\\Downloads\\NumberGuesserPlus\\NumberGuesserPlus\\NumberGuesserPlus.Core\\Entities\\RepoConfig.cs",
+              "RelativeToolTip": "NumberGuesserPlus.Core\\Entities\\RepoConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T14:28:11.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GameState.cs",
+              "DocumentMoniker": "C:\\Users\\l\\Downloads\\NumberGuesserPlus\\NumberGuesserPlus\\NumberGuesserPlus.Core\\Entities\\GameState.cs",
+              "RelativeDocumentMoniker": "NumberGuesserPlus.Core\\Entities\\GameState.cs",
+              "ToolTip": "C:\\Users\\l\\Downloads\\NumberGuesserPlus\\NumberGuesserPlus\\NumberGuesserPlus.Core\\Entities\\GameState.cs",
+              "RelativeToolTip": "NumberGuesserPlus.Core\\Entities\\GameState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T14:27:56.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GameInfo.cs",
+              "DocumentMoniker": "C:\\Users\\l\\Downloads\\NumberGuesserPlus\\NumberGuesserPlus\\NumberGuesserPlus.Core\\Entities\\GameInfo.cs",
+              "RelativeDocumentMoniker": "NumberGuesserPlus.Core\\Entities\\GameInfo.cs",
+              "ToolTip": "C:\\Users\\l\\Downloads\\NumberGuesserPlus\\NumberGuesserPlus\\NumberGuesserPlus.Core\\Entities\\GameInfo.cs",
+              "RelativeToolTip": "NumberGuesserPlus.Core\\Entities\\GameInfo.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T14:27:45.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "C:\\Users\\l\\Downloads\\NumberGuesserPlus\\NumberGuesserPlus\\NumberGuesserPlus.Infrastructure\\Repo\\Repository.cs",
+              "RelativeDocumentMoniker": "NumberGuesserPlus.Infrastructure\\Repo\\Repository.cs",
+              "ToolTip": "C:\\Users\\l\\Downloads\\NumberGuesserPlus\\NumberGuesserPlus\\NumberGuesserPlus.Infrastructure\\Repo\\Repository.cs",
+              "RelativeToolTip": "NumberGuesserPlus.Infrastructure\\Repo\\Repository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T14:26:17.702Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

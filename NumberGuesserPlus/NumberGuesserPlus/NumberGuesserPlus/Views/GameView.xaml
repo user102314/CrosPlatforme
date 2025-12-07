@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="NumberGuesserPlus.Views.GameView"
+             xmlns:converters="clr-namespace:NumberGuesserPlus.Converters"
+             Title="GameView">
+    <ContentPage.Resources>
+        <converters:BooleanToColorConverter x:Key="BooleanToColorConverter"
+                                  TrueColor="RoyalBlue"
+                                  FalseColor="LightGray"/>
+    </ContentPage.Resources>
+    <ScrollView>
+        <VerticalStackLayout Spacing="20" Padding="20">
+
+            <!-- Game Status -->
+            <Frame BackgroundColor="#f0f8ff">
+                <VerticalStackLayout Spacing="5">
+                    <Label Text="NUMBER GUESSER PLUS" FontSize="18" FontAttributes="Bold" 
+                           HorizontalOptions="Center" TextColor="Navy"/>
+
+                    <Grid ColumnDefinitions="*,*" RowDefinitions="*,*,*,*">
+                        <Label Text="Niveau:" Grid.Row="0" Grid.Column="0"/>
+                        <Label Text="{Binding CurrentLevel}" Grid.Row="0" Grid.Column="1" FontAttributes="Bold"/>
+
+                        <Label Text="Score total:" Grid.Row="1" Grid.Column="0"/>
+                        <Label Text="{Binding TotalScore}" Grid.Row="1" Grid.Column="1" FontAttributes="Bold"/>
+
+                        <Label Text="Plage:" Grid.Row="2" Grid.Column="0"/>
+                        <Label Text="{Binding RangeText}" Grid.Row="2" Grid.Column="1" FontAttributes="Bold"/>
+
+                        <Label Text="Essais:" Grid.Row="3" Grid.Column="0"/>
+                        <Label Text="{Binding AttemptsText}" Grid.Row="3" Grid.Column="1" FontAttributes="Bold"/>
+                    </Grid>
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- Game Message -->
+            <Label Text="{Binding GameMessage}" FontSize="14" FontAttributes="Bold" 
+                   HorizontalTextAlignment="Center" TextColor="{Binding MessageColor}"/>
+
+            <!-- Guess Input -->
+            <Frame IsVisible="{Binding CanMakeGuess}">
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="Entrez votre proposition :" FontSize="14"/>
+                    <Entry x:Name="GuessEntry" Text="{Binding CurrentGuess,Mode =OneWayToSource }" 
+                           Keyboard="Numeric" Placeholder="Nombre..."
+                           HorizontalTextAlignment="Center" FontSize="16"
+                           />
+                    <Button Text="Deviner !" Command="{Binding MakeGuessCommand}" 
+                            BackgroundColor="RoyalBlue" TextColor="White"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- Game Controls -->
+            <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
+                <Button Text="Niveau Suivant" Command="{Binding NextLevelCommand}" 
+                        IsVisible="{Binding CanGoToNextLevel}"
+                        BackgroundColor="Green" TextColor="White" Grid.Column="0"/>
+
+                <Button Text="Nouvelle Partie" Command="{Binding ResetGameCommand}" 
+                        BackgroundColor="Orange" TextColor="White" Grid.Column="1"/>
+            </Grid>
+
+            <Button Text="Terminer et Sauvegarder" Command="{Binding EndGameCommand}" 
+                    BackgroundColor="Purple" TextColor="White"/>
+
+            <!-- Save/Load -->
+            <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
+                <Button Text="💾 Sauvegarder" Command="{Binding SaveGameCommand}" 
+                        BackgroundColor="DarkSlateBlue" TextColor="White" Grid.Column="0"/>
+
+                <Button Text="📂 Charger" Command="{Binding LoadGameCommand}" 
+                        BackgroundColor="{Binding CanLoadGame, Converter={StaticResource BooleanToColorConverter}}"
+                        IsEnabled="{Binding CanLoadGame}" TextColor="White" Grid.Column="1"/>
+            </Grid>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

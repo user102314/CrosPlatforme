@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "dgSpecHash": "KoLUSD3kgzw=",
+  "success": false,
+  "projectFilePath": "C:\\Users\\l\\source\\repos\\ScoreDesMatchs\\ScoreDesMatchs.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\l\\.nuget\\packages\\microsoft.windows.sdk.net.ref\\10.0.19041.57\\microsoft.windows.sdk.net.ref.10.0.19041.57.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1015",
+      "level": "Error",
+      "message": "Les éléments PackageReference suivants n'ont pas de version spécifiée\u00A0: Microsoft.Maui.Controls, Microsoft.Maui.Controls.Compatibility",
+      "projectPath": "C:\\Users\\l\\source\\repos\\ScoreDesMatchs\\ScoreDesMatchs.csproj",
+      "filePath": "C:\\Users\\l\\source\\repos\\ScoreDesMatchs\\ScoreDesMatchs.csproj",
+      "targetGraphs": []
+    }
+  ]
+}

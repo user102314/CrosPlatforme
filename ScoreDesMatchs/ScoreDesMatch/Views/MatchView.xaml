@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             
+             xmlns:vm="clr-namespace:ScoreDesMatchs.ViewModels"
+             xmlns:conv="clr-namespace:ScoreDesMatchs.Converters"
+             
+             x:Class="ScoreDesMatchs.Views.MatchView"
+             Title="Score des Matchs"
+             Padding="20">
+
+    <ContentPage.BindingContext>
+        <vm:MatchViewModel />
+    </ContentPage.BindingContext>
+
+    <ContentPage.Resources>
+        <conv:WinnerColorConverter x:Key="WinnerColorConverter" />
+    </ContentPage.Resources>
+
+    <VerticalStackLayout Spacing="20" HorizontalOptions="Center" VerticalOptions="Center">
+
+        <Label Text="Résultats en Direct" 
+               FontSize="Title" 
+               FontAttributes="Bold" 
+               TextColor="#2196F3"/>
+
+        <Border x:Name="MatchBorder"
+                Padding="15" StrokeShape="RoundRectangle 10" 
+                Stroke="#CCCCCC" BackgroundColor="#F0F0F0"
+                x:DataType="{x:Type vm:MatchViewModel}">
+
+            <Grid ColumnDefinitions="*,Auto,*" ColumnSpacing="10" 
+      RowDefinitions="Auto,Auto">
+
+                <Label Text="{Binding CurrentMatch.EquipeA}" 
+           Grid.Row="0" Grid.Column="0" 
+           HorizontalTextAlignment="End" 
+           FontSize="Large" FontAttributes="Bold"/>
+
+                <Label Text="{Binding CurrentMatch.EquipeB}" 
+           Grid.Row="0" Grid.Column="2" 
+           HorizontalTextAlignment="Start" 
+           FontSize="Large" FontAttributes="Bold"/>
+
+                <Label Text="{Binding CurrentMatch.ScoreA}" 
+           Grid.Row="1" Grid.Column="0" 
+           HorizontalTextAlignment="End" 
+           FontSize="30" FontAttributes="Bold"
+           TextColor="{Binding CurrentMatch.ScoreA, 
+                              Converter={StaticResource WinnerColorConverter}, 
+                              ConverterParameter={Binding CurrentMatch.ScoreB}}"
+           />
+
+                <Label Text="-" 
+           Grid.Row="1" Grid.Column="1" 
+           HorizontalTextAlignment="Center" 
+           FontSize="30" FontAttributes="Bold" VerticalOptions="Center"/>
+
+                <Label Text="{Binding CurrentMatch.ScoreB}" 
+           Grid.Row="1" Grid.Column="2" 
+           HorizontalTextAlignment="Start" 
+           FontSize="30" FontAttributes="Bold"
+           TextColor="{Binding CurrentMatch.ScoreB, 
+                              Converter={StaticResource WinnerColorConverter}, 
+                              ConverterParameter={Binding CurrentMatch.ScoreA}}"
+           />
+            </Grid>
+
+            <Border.Triggers>
+                <DataTrigger TargetType="Border"
+                             Binding="{Binding CurrentMatch.ScoreA}"
+                             Value="{Binding CurrentMatch.ScoreB}">
+                    <DataTrigger.Setters>
+                        <Setter Property="BackgroundColor" Value="#FFFACD" />
+                        <Setter Property="Stroke" Value="Orange" />
+                    </DataTrigger.Setters>
+                </DataTrigger>
+
+                <DataTrigger TargetType="Border"
+                             Binding="{Binding CurrentMatch.ScoreA}"
+                             Value="{Binding CurrentMatch.ScoreA}">
+                    <DataTrigger.Setters>
+                        <Setter Property="BackgroundColor" Value="#F0F0F0" />
+                        <Setter Property="Stroke" Value="#CCCCCC" />
+                    </DataTrigger.Setters>
+                </DataTrigger>
+
+            </Border.Triggers>
+
+        </Border>
+
+        <Label Text="{Binding MatchResult}" FontSize="Medium" HorizontalOptions="Center"/>
+
+    </VerticalStackLayout>
+</ContentPage>

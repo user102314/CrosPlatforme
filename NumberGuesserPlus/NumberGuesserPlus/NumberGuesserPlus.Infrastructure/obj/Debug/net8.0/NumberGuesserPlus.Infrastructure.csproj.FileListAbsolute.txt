@@ -1,0 +1,16 @@
+C:\Users\l\Downloads\NumberGuesserPlus\NumberGuesserPlus\NumberGuesserPlus.Infrastructure\bin\Debug\net8.0\NumberGuesserPlus.Infrastructure.deps.json
+C:\Users\l\Downloads\NumberGuesserPlus\NumberGuesserPlus\NumberGuesserPlus.Infrastructure\bin\Debug\net8.0\NumberGuesserPlus.Infrastructure.dll
+C:\Users\l\Downloads\NumberGuesserPlus\NumberGuesserPlus\NumberGuesserPlus.Infrastructure\bin\Debug\net8.0\NumberGuesserPlus.Infrastructure.pdb
+C:\Users\l\Downloads\NumberGuesserPlus\NumberGuesserPlus\NumberGuesserPlus.Infrastructure\bin\Debug\net8.0\NumberGuesserPlus.Core.dll
+C:\Users\l\Downloads\NumberGuesserPlus\NumberGuesserPlus\NumberGuesserPlus.Infrastructure\bin\Debug\net8.0\NumberGuesserPlus.Core.pdb
+C:\Users\l\Downloads\NumberGuesserPlus\NumberGuesserPlus\NumberGuesserPlus.Infrastructure\obj\Debug\net8.0\NumberGuesserPlus.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\l\Downloads\NumberGuesserPlus\NumberGuesserPlus\NumberGuesserPlus.Infrastructure\obj\Debug\net8.0\NumberGuesserPlus.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\l\Downloads\NumberGuesserPlus\NumberGuesserPlus\NumberGuesserPlus.Infrastructure\obj\Debug\net8.0\NumberGuesserPlus.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\l\Downloads\NumberGuesserPlus\NumberGuesserPlus\NumberGuesserPlus.Infrastructure\obj\Debug\net8.0\NumberGuesserPlus.Infrastructure.AssemblyInfo.cs
+C:\Users\l\Downloads\NumberGuesserPlus\NumberGuesserPlus\NumberGuesserPlus.Infrastructure\obj\Debug\net8.0\NumberGuesserPlus.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\l\Downloads\NumberGuesserPlus\NumberGuesserPlus\NumberGuesserPlus.Infrastructure\obj\Debug\net8.0\NumberGuesserPlus.Infrastructure.sourcelink.json
+C:\Users\l\Downloads\NumberGuesserPlus\NumberGuesserPlus\NumberGuesserPlus.Infrastructure\obj\Debug\net8.0\NumberGu.66084F93.Up2Date
+C:\Users\l\Downloads\NumberGuesserPlus\NumberGuesserPlus\NumberGuesserPlus.Infrastructure\obj\Debug\net8.0\NumberGuesserPlus.Infrastructure.dll
+C:\Users\l\Downloads\NumberGuesserPlus\NumberGuesserPlus\NumberGuesserPlus.Infrastructure\obj\Debug\net8.0\refint\NumberGuesserPlus.Infrastructure.dll
+C:\Users\l\Downloads\NumberGuesserPlus\NumberGuesserPlus\NumberGuesserPlus.Infrastructure\obj\Debug\net8.0\NumberGuesserPlus.Infrastructure.pdb
+C:\Users\l\Downloads\NumberGuesserPlus\NumberGuesserPlus\NumberGuesserPlus.Infrastructure\obj\Debug\net8.0\ref\NumberGuesserPlus.Infrastructure.dll

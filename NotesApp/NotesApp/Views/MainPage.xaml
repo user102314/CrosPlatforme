@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:viewmodels="clr-namespace:NotesApp.ViewModels"
+             x:Class="NotesApp.Views.MainPage"
+             x:DataType="viewmodels:MainViewModel"
+             Title="Notes App">
+
+    <Grid RowDefinitions="Auto,*,Auto" 
+          Padding="20">
+
+        <!-- Titre -->
+        <Label Grid.Row="0"
+               Text="Gestion des Notes"
+               FontSize="32"
+               FontAttributes="Bold"
+               HorizontalOptions="Center"
+               Margin="0,20,0,40"/>
+
+        <!-- Options -->
+        <VerticalStackLayout Grid.Row="1"
+                            Spacing="20"
+                            VerticalOptions="Center">
+
+            <Button Text="Ajouter une Note"
+                    Command="{Binding AjouterNoteCommand}"
+                    BackgroundColor="#2196F3"
+                    TextColor="White"
+                    FontSize="18"
+                    HeightRequest="60"
+                    CornerRadius="10"/>
+
+            <Button Text="Voir les Notes"
+                    Command="{Binding VoirNotesCommand}"
+                    BackgroundColor="#4CAF50"
+                    TextColor="White"
+                    FontSize="18"
+                    HeightRequest="60"
+                    CornerRadius="10"/>
+
+        </VerticalStackLayout>
+
+        <!-- Footer -->
+        <Label Grid.Row="2"
+               Text="© 2025 Notes App"
+               FontSize="12"
+               HorizontalOptions="Center"
+               TextColor="Gray"
+               Margin="0,20,0,10"/>
+
+    </Grid>
+
+</ContentPage>

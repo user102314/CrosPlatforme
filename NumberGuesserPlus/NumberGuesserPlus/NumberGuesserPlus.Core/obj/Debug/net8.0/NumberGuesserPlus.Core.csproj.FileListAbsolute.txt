@@ -1,0 +1,12 @@
+C:\Users\l\Downloads\NumberGuesserPlus\NumberGuesserPlus\NumberGuesserPlus.Core\bin\Debug\net8.0\NumberGuesserPlus.Core.deps.json
+C:\Users\l\Downloads\NumberGuesserPlus\NumberGuesserPlus\NumberGuesserPlus.Core\bin\Debug\net8.0\NumberGuesserPlus.Core.dll
+C:\Users\l\Downloads\NumberGuesserPlus\NumberGuesserPlus\NumberGuesserPlus.Core\bin\Debug\net8.0\NumberGuesserPlus.Core.pdb
+C:\Users\l\Downloads\NumberGuesserPlus\NumberGuesserPlus\NumberGuesserPlus.Core\obj\Debug\net8.0\NumberGuesserPlus.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\l\Downloads\NumberGuesserPlus\NumberGuesserPlus\NumberGuesserPlus.Core\obj\Debug\net8.0\NumberGuesserPlus.Core.AssemblyInfoInputs.cache
+C:\Users\l\Downloads\NumberGuesserPlus\NumberGuesserPlus\NumberGuesserPlus.Core\obj\Debug\net8.0\NumberGuesserPlus.Core.AssemblyInfo.cs
+C:\Users\l\Downloads\NumberGuesserPlus\NumberGuesserPlus\NumberGuesserPlus.Core\obj\Debug\net8.0\NumberGuesserPlus.Core.csproj.CoreCompileInputs.cache
+C:\Users\l\Downloads\NumberGuesserPlus\NumberGuesserPlus\NumberGuesserPlus.Core\obj\Debug\net8.0\NumberGuesserPlus.Core.sourcelink.json
+C:\Users\l\Downloads\NumberGuesserPlus\NumberGuesserPlus\NumberGuesserPlus.Core\obj\Debug\net8.0\NumberGuesserPlus.Core.dll
+C:\Users\l\Downloads\NumberGuesserPlus\NumberGuesserPlus\NumberGuesserPlus.Core\obj\Debug\net8.0\refint\NumberGuesserPlus.Core.dll
+C:\Users\l\Downloads\NumberGuesserPlus\NumberGuesserPlus\NumberGuesserPlus.Core\obj\Debug\net8.0\NumberGuesserPlus.Core.pdb
+C:\Users\l\Downloads\NumberGuesserPlus\NumberGuesserPlus\NumberGuesserPlus.Core\obj\Debug\net8.0\ref\NumberGuesserPlus.Core.dll

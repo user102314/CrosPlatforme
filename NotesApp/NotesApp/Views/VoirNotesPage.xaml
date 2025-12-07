@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:viewmodels="clr-namespace:NotesApp.ViewModels"
+             xmlns:models="clr-namespace:NotesApp.Model.Entities" 
+             x:Class="NotesApp.Views.VoirNotesPage"
+             x:DataType="viewmodels:VoirNotesViewModel"
+             Title="Mes Notes">
+
+    <Grid RowDefinitions="Auto,*,Auto"
+          Padding="20">
+
+        <Label Grid.Row="0"
+               Text="Liste des Notes"
+               FontSize="28"
+               FontAttributes="Bold"
+               HorizontalOptions="Center"
+               Margin="0,10,0,20"/>
+
+        <RefreshView Grid.Row="1"
+                     IsRefreshing="{Binding IsRefreshing}"
+                     Command="{Binding ChargerNotesCommand}">
+
+            <CollectionView ItemsSource="{Binding Notes}"
+                            EmptyView="Aucune note disponible">
+
+                <CollectionView.ItemTemplate>
+                    <DataTemplate x:DataType="models:Note">
+                        <SwipeView>
+                            
+                            <Frame Margin="0,5"
+                                   Padding="15"
+                                   BackgroundColor="White"
+                                   BorderColor="LightGray"
+                                   CornerRadius="10"
+                                   HasShadow="True">
+
+                                <VerticalStackLayout Spacing="8">
+
+                                    <Label Text="{Binding Titre}"
+                                           FontSize="18"
+                                           FontAttributes="Bold"
+                                           TextColor="#2196F3"/>
+
+                                    <Label Text="{Binding Contenu}"
+                                           FontSize="14"
+                                           TextColor="Gray"
+                                           MaxLines="3"
+                                           LineBreakMode="TailTruncation"/>
+
+                                    <Label Text="{Binding DateCreation, StringFormat='{0:dd/MM/yyyy HH:mm}'}"
+                                           FontSize="12"
+                                           TextColor="DarkGray"
+                                           HorizontalOptions="End"/>
+
+                                </VerticalStackLayout>
+
+                            </Frame>
+                        </SwipeView>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+
+            </CollectionView>
+
+        </RefreshView>
+
+        <Button Grid.Row="2"
+                Text="Retour"
+                Command="{Binding RetourCommand}"
+                BackgroundColor="Gray"
+                TextColor="White"
+                FontSize="16"
+                HeightRequest="50"
+                CornerRadius="10"
+                Margin="0,20,0,0"/>
+
+    </Grid>
+
+</ContentPage>
